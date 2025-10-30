@@ -6,12 +6,23 @@ void main() {
   lists();
   User ur = User();
   ur.profile();
+  sets();
 }
 
 // String greet() {
 //   return 'Hello';
 // }
-
+ void sets() {
+    Set<String> names = {'Alice', 'Bob', 'Charlie'};
+    print(names);
+    // names.add('Bob');
+    names.add('Tim');
+    print(names);
+    names.remove('Alice');
+    print(names);
+    print(names.length);
+  }
+  
 String greet() => 'Hello';
 
 int getAge() {
@@ -34,4 +45,5 @@ class User {
   void profile() {
     print('Username: $username, Age: $age');
   }
+
 }
